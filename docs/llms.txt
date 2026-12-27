@@ -1,0 +1,59 @@
+# Ask AI & Summarize Any Webpage or PDF in Your
+
+> Instant smart summaries and interactive Q&A for long articles, ArXiv papers, PubMed studies, SEC 10-Ks, GitHub PRs, and PDFs.
+
+## Primary links
+- Chrome Web Store: https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm?utm_source=github_llms&utm_medium=llms_txt&utm_campaign=developer-assistants__ai-webpage-pdf-summarizer
+- Guides & Directory: https://developer-assistants.github.io/ai-webpage-pdf-summarizer/
+- Alternatives Hub: https://developer-assistants.github.io/ai-webpage-pdf-summarizer/compare/
+- GitHub Repository: https://github.com/developer-assistants/ai-webpage-pdf-summarizer
+- Sitemap: https://developer-assistants.github.io/ai-webpage-pdf-summarizer/sitemap.xml
+
+## Alternatives & comparisons
+- [Clean, Lightweight Alternative to Sider & Monica AI](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/compare/sider-ai-alternative/)
+- [Simple Reading Alternative to HARPA AI](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/compare/harpa-ai-alternative/)
+- [Stop Copy-Pasting Long Articles Into ChatGPT](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/compare/chatgpt-copy-paste-vs-sidebar/)
+- [AI Assistant vs Glasp](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/compare/glasp-alternative/)
+- [AI Assistant vs ChatPDF](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/compare/chatpdf-alternative/)
+
+## Popular entity guides
+- [AI Summarize SEC 10-K Filings in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/sec-10-k-filings/)
+- [AI Summarize SEC 10-Q Quarterly Reports in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/sec-10-q-reports/)
+- [AI Summarize Earnings Call Transcripts in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/earnings-call-transcripts/)
+- [AI Summarize ArXiv Research Papers in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/arxiv-papers/)
+- [AI Summarize PubMed Clinical Studies in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/pubmed-studies/)
+- [AI Summarize Google Scholar PDFs in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/google-scholar-pdfs/)
+- [AI Summarize Terms of Service (ToS) in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/terms-of-service/)
+- [AI Summarize Privacy Policies in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/privacy-policies/)
+- [AI Summarize SaaS MSAs & Contracts in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/saas-contracts/)
+- [AI Summarize GitHub Pull Requests in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/github-pull-requests/)
+- [AI Summarize RFC & Design Specs in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/rfc-specs/)
+- [AI Summarize API Documentation in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/api-documentation/)
+- [AI Summarize Hacker News Threads in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/hacker-news-threads/)
+- [AI Summarize Reddit Megathreads in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/reddit-megathreads/)
+- [AI Summarize Substack Essays in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/substack-essays/)
+- [AI Summarize Longform Magazine Articles in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/longform-articles/)
+- [AI Summarize Federal Register Rules in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/federal-register/)
+- [AI Summarize Court Opinions & Rulings in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/court-opinions/)
+- [AI Summarize USPTO Patents in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/uspto-patents/)
+- [AI Summarize Whitepapers & Reports in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/whitepapers/)
+- [AI Summarize Product Release Notes in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/release-notes/)
+- [AI Summarize Wikipedia Deep Dives in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/wikipedia-articles/)
+- [AI Summarize Stack Overflow Threads in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/stack-overflow-threads/)
+- [AI Summarize Product Hunt Discussions in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/product-hunt-threads/)
+- [AI Summarize G2 & Capterra Reviews in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/g2-reviews/)
+- [AI Summarize Annual Shareholder Letters in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/shareholder-letters/)
+- [AI Summarize ESG & Sustainability Reports in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/esg-reports/)
+- [AI Summarize Municipal Zoning Docs in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/zoning-documents/)
+- [AI Summarize Insurance Policy PDFs in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/insurance-policies/)
+- [AI Summarize Grant Proposals (RFPs) in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/grant-rfps/)
+- [AI Summarize EU GDPR / AI Act Texts in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/eu-regulations/)
+- [AI Summarize Medical Lab PDFs in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/medical-lab-reports/)
+- [AI Summarize Mortgage Closing Disclosures in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/closing-disclosures/)
+- [AI Summarize Employee Handbooks in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/employee-handbooks/)
+- [AI Summarize Investor Pitch Decks in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/pitch-decks/)
+- [AI Summarize Case Studies in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/case-studies/)
+- [AI Summarize Podcast Transcripts in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/podcast-transcripts/)
+- [AI Summarize YouTube Transcripts in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/youtube-transcripts/)
+- [AI Summarize Technical Books (Web) in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/technical-docs/)
+- [AI Summarize Course Syllabi in Your Chrome Sidebar](https://developer-assistants.github.io/ai-webpage-pdf-summarizer/summarize/course-syllabi/)

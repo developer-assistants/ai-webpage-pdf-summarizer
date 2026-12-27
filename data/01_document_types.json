@@ -1,0 +1,227 @@
+[
+  {
+    "doc_type": "SEC 10-K Filings",
+    "category": "Finance",
+    "summary_benefit": "Extract risk factors, revenue segments & debt notes fast"
+  },
+  {
+    "doc_type": "SEC 10-Q Quarterly Reports",
+    "category": "Finance",
+    "summary_benefit": "Compare QoQ margin shifts and cash burn in seconds"
+  },
+  {
+    "doc_type": "Earnings Call Transcripts",
+    "category": "Finance",
+    "summary_benefit": "Pull management guidance, Q&A pushback & key KPIs"
+  },
+  {
+    "doc_type": "ArXiv Research Papers",
+    "category": "Academia",
+    "summary_benefit": "Summarize methodology, novelty, benchmarks & limitations"
+  },
+  {
+    "doc_type": "PubMed Clinical Studies",
+    "category": "Healthcare",
+    "summary_benefit": "Extract sample size, p-value, outcomes & caveats"
+  },
+  {
+    "doc_type": "Google Scholar PDFs",
+    "category": "Academia",
+    "summary_benefit": "Chat directly with long academic PDFs in your sidebar"
+  },
+  {
+    "doc_type": "Terms of Service (ToS)",
+    "category": "Legal",
+    "summary_benefit": "Spot auto-renewal traps, arbitration & data clauses"
+  },
+  {
+    "doc_type": "Privacy Policies",
+    "category": "Legal",
+    "summary_benefit": "Summarize what data an app collects and shares"
+  },
+  {
+    "doc_type": "SaaS MSAs & Contracts",
+    "category": "Legal / B2B",
+    "summary_benefit": "Flag indemnity, SLA & termination notice risks"
+  },
+  {
+    "doc_type": "GitHub Pull Requests",
+    "category": "Engineering",
+    "summary_benefit": "Get concise diff summaries and edge-case questions"
+  },
+  {
+    "doc_type": "RFC & Design Specs",
+    "category": "Engineering",
+    "summary_benefit": "Digest multi-page engineering RFCs in 60 seconds"
+  },
+  {
+    "doc_type": "API Documentation",
+    "category": "Engineering",
+    "summary_benefit": "Ask interactive questions about endpoints & auth"
+  },
+  {
+    "doc_type": "Hacker News Threads",
+    "category": "Tech News",
+    "summary_benefit": "Distill 400+ comments into core pros, cons & insights"
+  },
+  {
+    "doc_type": "Reddit Megathreads",
+    "category": "Research",
+    "summary_benefit": "Pull consensus recommendations from huge threads"
+  },
+  {
+    "doc_type": "Substack Essays",
+    "category": "Reading",
+    "summary_benefit": "Extract core thesis and mental models quickly"
+  },
+  {
+    "doc_type": "Longform Magazine Articles",
+    "category": "Reading",
+    "summary_benefit": "Get key takeaways before committing 25 minutes"
+  },
+  {
+    "doc_type": "Federal Register Rules",
+    "category": "Government",
+    "summary_benefit": "Digest dense regulatory proposals & deadlines"
+  },
+  {
+    "doc_type": "Court Opinions & Rulings",
+    "category": "Legal",
+    "summary_benefit": "Summarize holdings, facts & dissenting reasoning"
+  },
+  {
+    "doc_type": "USPTO Patents",
+    "category": "IP / R&D",
+    "summary_benefit": "Understand patent claims without drowning in legalese"
+  },
+  {
+    "doc_type": "Whitepapers & Reports",
+    "category": "B2B",
+    "summary_benefit": "Skip marketing fluff and pull actual numbers"
+  },
+  {
+    "doc_type": "Product Release Notes",
+    "category": "Engineering",
+    "summary_benefit": "Summarize breaking changes from huge changelogs"
+  },
+  {
+    "doc_type": "Wikipedia Deep Dives",
+    "category": "Education",
+    "summary_benefit": "Ask follow-up Q&A on dense historical/tech topics"
+  },
+  {
+    "doc_type": "Stack Overflow Threads",
+    "category": "Engineering",
+    "summary_benefit": "Synthesize the most upvoted modern fix"
+  },
+  {
+    "doc_type": "Product Hunt Discussions",
+    "category": "Startups",
+    "summary_benefit": "Summarize user feedback and competitor mentions"
+  },
+  {
+    "doc_type": "G2 & Capterra Reviews",
+    "category": "SaaS Buying",
+    "summary_benefit": "Pull recurring pros/cons across dozens of reviews"
+  },
+  {
+    "doc_type": "Annual Shareholder Letters",
+    "category": "Finance",
+    "summary_benefit": "Highlight strategic shifts & capital allocation"
+  },
+  {
+    "doc_type": "ESG & Sustainability Reports",
+    "category": "Corporate",
+    "summary_benefit": "Extract concrete targets vs vague pledges"
+  },
+  {
+    "doc_type": "Municipal Zoning Docs",
+    "category": "Real Estate",
+    "summary_benefit": "Ask quick questions about setbacks & permitted uses"
+  },
+  {
+    "doc_type": "Insurance Policy PDFs",
+    "category": "Personal",
+    "summary_benefit": "Spot exclusions, deductibles & waiting periods"
+  },
+  {
+    "doc_type": "Grant Proposals (RFPs)",
+    "category": "Nonprofit",
+    "summary_benefit": "Extract eligibility criteria, deadlines & scoring rubric"
+  },
+  {
+    "doc_type": "EU GDPR / AI Act Texts",
+    "category": "Compliance",
+    "summary_benefit": "Digest long legal articles and compliance obligations"
+  },
+  {
+    "doc_type": "Medical Lab PDFs",
+    "category": "Health Info",
+    "summary_benefit": "Clarify terminology before talking with your doctor"
+  },
+  {
+    "doc_type": "Mortgage Closing Disclosures",
+    "category": "Real Estate",
+    "summary_benefit": "Explain fees and APR line items simply"
+  },
+  {
+    "doc_type": "Employee Handbooks",
+    "category": "HR",
+    "summary_benefit": "Find PTO, vesting, and reimbursement rules fast"
+  },
+  {
+    "doc_type": "Investor Pitch Decks",
+    "category": "VC / Startups",
+    "summary_benefit": "Spot missing metrics and generate diligence questions"
+  },
+  {
+    "doc_type": "Case Studies",
+    "category": "Marketing",
+    "summary_benefit": "Extract baseline, tactics & verified ROI numbers"
+  },
+  {
+    "doc_type": "Podcast Transcripts",
+    "category": "Media",
+    "summary_benefit": "Pull timestamps, quotes & actionable takeaways"
+  },
+  {
+    "doc_type": "YouTube Transcripts",
+    "category": "Media",
+    "summary_benefit": "Summarize hour-long tutorials right inside the tab"
+  },
+  {
+    "doc_type": "Technical Books (Web)",
+    "category": "Learning",
+    "summary_benefit": "Clarify concepts interactively as you read"
+  },
+  {
+    "doc_type": "Course Syllabi",
+    "category": "Students",
+    "summary_benefit": "Extract exam weights, key dates & reading lists"
+  },
+  {
+    "doc_type": "Local News Investigations",
+    "category": "Reading",
+    "summary_benefit": "Get bullet-point timelines of complex stories"
+  },
+  {
+    "doc_type": "Crypto / Protocol Whitepapers",
+    "category": "Tech",
+    "summary_benefit": "Audit tokenomics claims & architecture assumptions"
+  },
+  {
+    "doc_type": "Open Source Issues",
+    "category": "Engineering",
+    "summary_benefit": "Catch up on 100-comment bug threads fast"
+  },
+  {
+    "doc_type": "Vendor Security Questionnaires",
+    "category": "Compliance",
+    "summary_benefit": "Find SOC 2 / encryption / retention specifics"
+  },
+  {
+    "doc_type": "HOA Bylaws & CC&Rs",
+    "category": "Real Estate",
+    "summary_benefit": "Check rental caps, pet rules & special assessments"
+  }
+]

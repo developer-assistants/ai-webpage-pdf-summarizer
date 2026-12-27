@@ -1,0 +1,152 @@
+[
+  {
+    "workflow_name": "Equity Research Analyst",
+    "sector": "Finance",
+    "workflow_goal": "Pull KPIs, risks & guidance across 10-Ks and earnings calls"
+  },
+  {
+    "workflow_name": "PhD Literature Review",
+    "sector": "Academia",
+    "workflow_goal": "Compare findings, datasets & gaps across ArXiv/PubMed"
+  },
+  {
+    "workflow_name": "Legal Contract Redlines",
+    "sector": "Legal",
+    "workflow_goal": "Highlight unusual liability, indemnity & renewal clauses"
+  },
+  {
+    "workflow_name": "Product Manager Competitor Audit",
+    "sector": "Product",
+    "workflow_goal": "Synthesize pricing, docs & G2 reviews in minutes"
+  },
+  {
+    "workflow_name": "Developer PR & RFC Review",
+    "sector": "Engineering",
+    "workflow_goal": "Summarize diffs, risks & missing test cases"
+  },
+  {
+    "workflow_name": "Journalist Fact-Checking",
+    "sector": "Media",
+    "workflow_goal": "Extract claims, dates & named sources from dense PDFs"
+  },
+  {
+    "workflow_name": "Student Exam Prep",
+    "sector": "Education",
+    "workflow_goal": "Turn lecture PDFs and articles into quick Q&A quizzes"
+  },
+  {
+    "workflow_name": "VC Due Diligence",
+    "sector": "Finance",
+    "workflow_goal": "Generate sharp questions from pitch decks & whitepapers"
+  },
+  {
+    "workflow_name": "SEO Content Research",
+    "sector": "Marketing",
+    "workflow_goal": "Outline top ranking articles & spot missing subtopics"
+  },
+  {
+    "workflow_name": "Sales Account Research",
+    "sector": "Sales",
+    "workflow_goal": "Summarize prospect 10-K, news & product docs before calls"
+  },
+  {
+    "workflow_name": "Medical Literature Digest",
+    "sector": "Healthcare",
+    "workflow_goal": "Compare clinical study endpoints and sample sizes"
+  },
+  {
+    "workflow_name": "Real Estate Due Diligence",
+    "sector": "Real Estate",
+    "workflow_goal": "Check HOA bylaws, zoning docs & disclosures fast"
+  },
+  {
+    "workflow_name": "UX Research Synthesis",
+    "sector": "Design",
+    "workflow_goal": "Summarize long Reddit/forum feedback threads"
+  },
+  {
+    "workflow_name": "Policy & Compliance Analyst",
+    "sector": "Legal",
+    "workflow_goal": "Break down regulatory updates and effective dates"
+  },
+  {
+    "workflow_name": "Startup Founder Reading",
+    "sector": "Startups",
+    "workflow_goal": "Digest Hacker News & Substack essays in 60 seconds"
+  },
+  {
+    "workflow_name": "Grant Writer RFP Prep",
+    "sector": "Nonprofit",
+    "workflow_goal": "Extract eligibility checklists from 80-page RFPs"
+  },
+  {
+    "workflow_name": "Customer Success Prep",
+    "sector": "Support",
+    "workflow_goal": "Summarize help docs & release notes for client QBRs"
+  },
+  {
+    "workflow_name": "Technical Writer Audits",
+    "sector": "Engineering",
+    "workflow_goal": "Spot confusing gaps in API documentation"
+  },
+  {
+    "workflow_name": "Patent Research",
+    "sector": "IP / R&D",
+    "workflow_goal": "Compare claims quickly across USPTO pages"
+  },
+  {
+    "workflow_name": "HR Policy Quick Answers",
+    "sector": "HR",
+    "workflow_goal": "Answer benefits & handbook questions instantly"
+  },
+  {
+    "workflow_name": "Travel Visa Research",
+    "sector": "Travel",
+    "workflow_goal": "Simplify official embassy pages into checklists"
+  },
+  {
+    "workflow_name": "Crypto / Web3 Research",
+    "sector": "Tech",
+    "workflow_goal": "Extract architecture specs & security assumptions"
+  },
+  {
+    "workflow_name": "Book Summary Notes",
+    "sector": "Learning",
+    "workflow_goal": "Pull actionable frameworks from long web essays"
+  },
+  {
+    "workflow_name": "Insurance Comparison",
+    "sector": "Finance",
+    "workflow_goal": "Spot hidden exclusions side-by-side"
+  },
+  {
+    "workflow_name": "Recruiter Tech Briefs",
+    "sector": "HR",
+    "workflow_goal": "Understand engineering role specs & jargon fast"
+  },
+  {
+    "workflow_name": "Procurement Vendor Review",
+    "sector": "Operations",
+    "workflow_goal": "Summarize security & SLA pages before signing"
+  },
+  {
+    "workflow_name": "Market Research Analyst",
+    "sector": "Business",
+    "workflow_goal": "Turn long industry reports into executive bullets"
+  },
+  {
+    "workflow_name": "Executive Briefing",
+    "sector": "Leadership",
+    "workflow_goal": "Get 5-bullet BLUF summaries of any long page"
+  },
+  {
+    "workflow_name": "Podcast Show Prep",
+    "sector": "Media",
+    "workflow_goal": "Digest guest articles & interviews before recording"
+  },
+  {
+    "workflow_name": "Everyday Terms Checker",
+    "sector": "Personal",
+    "workflow_goal": "Check refund & cancellation traps before paying"
+  }
+]
