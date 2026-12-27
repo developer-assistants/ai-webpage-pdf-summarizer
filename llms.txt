@@ -1,4 +1,4 @@
-# Ask AI & Summarize Any Webpage or PDF in Your
+# Summarize any webpage or PDF in Chrome sidebar
 
 > Instant smart summaries and interactive Q&A for long articles, ArXiv papers, PubMed studies, SEC 10-Ks, GitHub PRs, and PDFs.
 
