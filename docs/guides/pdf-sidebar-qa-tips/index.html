@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Interactive Q&amp;A for PDFs Inside Chrome</title>
-  <meta name="description" content="Ask specific page-level questions instead of generic overviews." />
+  <meta name="description" content="Get sharper, verifiable answers from long PDFs inside Chrome by asking focused section-based follow-up questions." />
   <link rel="canonical" href="https://developer-assistants.github.io/ai-webpage-pdf-summarizer/guides/pdf-sidebar-qa-tips/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Interactive Q&amp;A for PDFs Inside Chrome" />
-  <meta property="og:description" content="Ask specific page-level questions instead of generic overviews." />
+  <meta property="og:description" content="Get sharper, verifiable answers from long PDFs inside Chrome by asking focused section-based follow-up questions." />
   <meta property="og:url" content="https://developer-assistants.github.io/ai-webpage-pdf-summarizer/guides/pdf-sidebar-qa-tips/" />
   <meta property="og:image" content="https://developer-assistants.github.io/ai-webpage-pdf-summarizer/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Assistant: Ask AI & Summary","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://developer-assistants.github.io/ai-webpage-pdf-summarizer/","installUrl":"https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm","downloadUrl":"https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Smart Chrome sidebar for instant webpage/PDF summaries & interactive Q&A","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"1"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why ask for verbatim quotes when reading PDFs?","acceptedAnswer":{"@type":"Answer","text":"Direct quotes let you jump straight to the source and catch misread phrasing immediately."}},{"@type":"Question","name":"Why didn't a scanned PDF summarize well?","acceptedAnswer":{"@type":"Answer","text":"Image-only scans lack a selectable text layer until processed with OCR."}},{"@type":"Question","name":"Can I query 50-to-100-page reports?","acceptedAnswer":{"@type":"Answer","text":"Yes. Break questions down by topic or section for the sharpest answers."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it work on webpages too?","acceptedAnswer":{"@type":"Answer","text":"Yes. Works on both HTML tabs and browser PDFs."}},{"@type":"Question","name":"Is it fast inside Chrome?","acceptedAnswer":{"@type":"Answer","text":"Yes. Clean lightweight sidebar right beside your tab."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>How to Chat With Open Browser PDFs Effectively</h1>
-        <p class="lead">Ask specific page-level questions instead of generic overviews.</p>
+        <p class="lead">Get sharper, verifiable answers from long PDFs inside Chrome by asking focused section-based follow-up questions.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=developer-assistants__ai-webpage-pdf-summarizer&amp;utm_content=guides-pdf-sidebar-qa-tips" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (1)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,39 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for AI Assistant in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Ask one clear question per turn</h3><p>Narrow prompts pull cleaner facts than cramming six unrelated asks into one sentence.</p></div>
+      <div class="well"><h3>Request exact quotes or sections</h3><p>Ask for the supporting phrase or section heading so you can verify accuracy fast.</p></div>
+      <div class="well"><h3>Watch scanned image PDFs</h3><p>Ensure the PDF has selectable text; image-only scans need OCR first.</p></div>
+      <div class="well"><h3>Check numbers &amp; negations</h3><p>Always confirm dates, currency units, and &#x27;not / except&#x27; qualifiers in the source.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>PDF sidebar Q&amp;A checklist</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Confirm the PDF contains selectable text (not a flat scan).</li>
+          <li>Start with a 5-bullet outline to map key sections.</li>
+          <li>Ask targeted questions about one section, risk, or metric at a time.</li>
+          <li>Ask for exact verbatim quotes around key figures or clauses.</li>
+          <li>Cross-check critical numbers directly against the open PDF.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install AI Assistant</h3><p>Add AI Assistant: Ask AI &amp; Summary free from the <a href="https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=developer-assistants__ai-webpage-pdf-summarizer&amp;utm_content=guides-pdf-sidebar-qa-tips" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Summarize SEC 10-K filings, PubMed studies, ArXiv papers, Terms of Service, and GitHub PRs directly in your Chrome sidebar with follow-up Q&amp;A. Includes 45 document-type guides, 30 role workflows, and a prompt builder CLI.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +126,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why ask for verbatim quotes when reading PDFs?</h3><p>Direct quotes let you jump straight to the source and catch misread phrasing immediately.</p></div>
+      <div class="faq-item"><h3>Why didn&#x27;t a scanned PDF summarize well?</h3><p>Image-only scans lack a selectable text layer until processed with OCR.</p></div>
+      <div class="faq-item"><h3>Can I query 50-to-100-page reports?</h3><p>Yes. Break questions down by topic or section for the sharpest answers.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it work on webpages too?</h3><p>Yes. Works on both HTML tabs and browser PDFs.</p></div>
+      <div class="faq-item"><h3>Is it fast inside Chrome?</h3><p>Yes. Clean lightweight sidebar right beside your tab.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../summarize/sec-10-k-filings/"><span class="dir-name">SEC 10-K Filings</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../summarize/sec-10-q-reports/"><span class="dir-name">SEC 10-Q Quarterly Reports</span><span class="dir-meta"></span></a>
