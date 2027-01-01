@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Enable PDF Reading in Chrome Extensions</title>
-  <meta name="description" content="Toggle &#x27;Allow access to file URLs&#x27; in chrome://extensions in 5 seconds." />
+  <meta name="description" content="Fix PDFs that fail to summarize inside Chrome by checking selectable text vs scanned images, local file permissions, and browser reloads." />
   <link rel="canonical" href="https://developer-assistants.github.io/ai-webpage-pdf-summarizer/troubleshooting/pdf-not-summarizing/" />
   <link rel="icon" type="image/png" href="../../assets/icon-32.png" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Enable PDF Reading in Chrome Extensions" />
-  <meta property="og:description" content="Toggle &#x27;Allow access to file URLs&#x27; in chrome://extensions in 5 seconds." />
+  <meta property="og:description" content="Fix PDFs that fail to summarize inside Chrome by checking selectable text vs scanned images, local file permissions, and browser reloads." />
   <meta property="og:url" content="https://developer-assistants.github.io/ai-webpage-pdf-summarizer/troubleshooting/pdf-not-summarizing/" />
   <meta property="og:image" content="https://developer-assistants.github.io/ai-webpage-pdf-summarizer/assets/screenshots/screenshot-1.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../../assets/style.css" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"AI Assistant: Ask AI & Summary","applicationCategory":"BrowserApplication","operatingSystem":"Chrome, Edge, Brave","url":"https://developer-assistants.github.io/ai-webpage-pdf-summarizer/","installUrl":"https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm","downloadUrl":"https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Smart Chrome sidebar for instant webpage/PDF summaries & interactive Q&A","aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","ratingCount":"1"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why won't my local downloaded PDF summarize?","acceptedAnswer":{"@type":"Answer","text":"Usually Chrome blocks extensions from reading file:// URLs until you toggle 'Allow access to file URLs' in extension details."}},{"@type":"Question","name":"Can AI summarize a flat image scan with zero text?","acceptedAnswer":{"@type":"Answer","text":"Not until OCR converts the scanned image into a selectable text layer."}},{"@type":"Question","name":"Should I refresh the tab after installing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Reload once so Chrome connects the sidebar cleanly."}},{"@type":"Question","name":"Does it work on password-locked PDFs?","acceptedAnswer":{"@type":"Answer","text":"No. Encrypted PDFs block reading until unlocked."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free from the Chrome Web Store."}},{"@type":"Question","name":"Does it work on Edge and Brave?","acceptedAnswer":{"@type":"Answer","text":"Yes. Chromium compatible."}}]}</script>
 </head>
 <body>
 <header class="site-header">
@@ -49,14 +50,14 @@
     <div class="hero-copy">
       <div class="hero-head-group">
         <h1>AI Sidebar Can&#x27;t Read a Local PDF? Quick Fix</h1>
-        <p class="lead">Toggle &#x27;Allow access to file URLs&#x27; in chrome://extensions in 5 seconds.</p>
+        <p class="lead">Fix PDFs that fail to summarize inside Chrome by checking selectable text vs scanned images, local file permissions, and browser reloads.</p>
         <div class="cta-row">
           <a class="btn btn--primary" href="https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm?utm_source=github_pages&amp;utm_medium=guide_hero&amp;utm_campaign=developer-assistants__ai-webpage-pdf-summarizer&amp;utm_content=troubleshooting-pdf-not-summarizing" target="_blank" rel="noopener">Add to Chrome</a>
           <a class="btn btn--secondary" href="../../compare/">Compare alternatives</a>
         </div>
       </div>
       <div class="hero-facts">
-        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Guide</span></div>
+        <div class="fact-cell"><span class="fact-label">Topic</span><span class="fact-value">Practical guide</span></div>
         <div class="fact-cell"><span class="fact-label">Account needed</span><span class="fact-value">No</span></div>
         <div class="fact-cell"><span class="fact-label">Chrome Store</span><span class="fact-value">5.0 / 5 (1)</span></div>
       </div>
@@ -70,7 +71,7 @@
           </div>
         </div>
         <div class="slab-preview">
-          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Guide</span></div>
+          <div class="preview-row"><span class="preview-key">Best for</span><span class="preview-val">Chrome workflow guide</span></div>
           <div class="preview-row"><span class="preview-key">Price</span><span class="preview-val">Free ($0)</span></div>
           <div class="preview-row"><span class="preview-key">Browser</span><span class="preview-val">Chrome, Edge, Brave</span></div>
         </div>
@@ -83,10 +84,40 @@
 </section>
 <section class="sheet sheet--paper-2">
   <div class="container">
+      <div class="section-head">
+        <h2>Key things to know</h2>
+        <p>Updated December 2026 for AI Assistant in Chrome. Follow these practical guidelines inside Chrome, Edge, or Brave to save time and avoid common mistakes.</p>
+      </div>
+    <div class="grid-2">
+      <div class="well"><h3>Check selectable text first</h3><p>Try highlighting a sentence inside the PDF. If nothing selects, it is an image-only scan requiring OCR first.</p></div>
+      <div class="well"><h3>Check local file:// permission</h3><p>To read local PDFs opened from disk, confirm &#x27;Allow access to file URLs&#x27; is enabled inside chrome://extensions.</p></div>
+      <div class="well"><h3>Refresh the PDF tab once</h3><p>Reload PDFs opened before installing or updating the extension.</p></div>
+      <div class="well"><h3>Verify DRM / password locks</h3><p>Password-protected or DRM-locked PDFs block text extraction until unlocked lawfully.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet">
+  <div class="container">
+      <div class="section-head">
+        <h2>6-step fix when a PDF won&#x27;t summarize</h2>
+        <p>Run through these quick checks in Chrome. Use this quick reference every time you work through this workflow inside your browser tab.</p>
+      </div>
+    <ul class="checklist">
+          <li>Test highlighting one word inside the PDF to confirm selectable text.</li>
+          <li>Enable &#x27;Allow access to file URLs&#x27; in chrome://extensions &gt; Details for local files.</li>
+          <li>Reload the PDF tab once after toggling permissions.</li>
+          <li>Check that the PDF is not password-encrypted or corrupted.</li>
+          <li>Split massive multi-hundred-page scans into focused sections if needed.</li>
+          <li>Try testing on a standard web PDF (like an ArXiv paper) to isolate the issue.</li>
+    </ul>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
     <div class="section-head"><h2>Setup in 3 steps</h2><p>Fast setup inside any Chromium browser.</p></div>
     <ol class="grid-3 list-steps">
       <li class="well"><h3>1. Install AI Assistant</h3><p>Add AI Assistant: Ask AI &amp; Summary free from the <a href="https://chromewebstore.google.com/detail/dhbodlhfhlomghgepaiblmhhojjldchm?utm_source=github_pages&amp;utm_medium=guide_steps-inline&amp;utm_campaign=developer-assistants__ai-webpage-pdf-summarizer&amp;utm_content=troubleshooting-pdf-not-summarizing" target="_blank" rel="noopener">Chrome Web Store</a>.</p></li>
-      <li class="well"><h3>2. Open the target page</h3><p>Visit the site or document covered in this guide.</p></li>
+      <li class="well"><h3>2. Open the target page</h3><p>Load any supported page in a regular Chrome, Edge, or Brave tab.</p></li>
       <li class="well"><h3>3. Run in one click</h3><p>Summarize SEC 10-K filings, PubMed studies, ArXiv papers, Terms of Service, and GitHub PRs directly in your Chrome sidebar with follow-up Q&amp;A. Includes 45 document-type guides, 30 role workflows, and a prompt builder CLI.</p></li>
     </ol>
     <div class="more-row">
@@ -96,7 +127,20 @@
 </section>
 <section class="sheet">
   <div class="container">
-    <div class="section-head"><h2>Related guides</h2><p>Jump straight into specific workflows.</p></div>
+    <div class="section-head"><h2>Frequently asked questions</h2><p>Common questions about this workflow.</p></div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>Why won&#x27;t my local downloaded PDF summarize?</h3><p>Usually Chrome blocks extensions from reading file:// URLs until you toggle &#x27;Allow access to file URLs&#x27; in extension details.</p></div>
+      <div class="faq-item"><h3>Can AI summarize a flat image scan with zero text?</h3><p>Not until OCR converts the scanned image into a selectable text layer.</p></div>
+      <div class="faq-item"><h3>Should I refresh the tab after installing?</h3><p>Yes. Reload once so Chrome connects the sidebar cleanly.</p></div>
+      <div class="faq-item"><h3>Does it work on password-locked PDFs?</h3><p>No. Encrypted PDFs block reading until unlocked.</p></div>
+      <div class="faq-item"><h3>Is it free?</h3><p>Yes. Free from the Chrome Web Store.</p></div>
+      <div class="faq-item"><h3>Does it work on Edge and Brave?</h3><p>Yes. Chromium compatible.</p></div>
+    </div>
+  </div>
+</section>
+<section class="sheet sheet--paper-2">
+  <div class="container">
+    <div class="section-head"><h2>Related guides</h2><p>Jump straight into related guides.</p></div>
     <div class="directory-grid">
       <a class="directory-link" href="../../summarize/sec-10-k-filings/"><span class="dir-name">SEC 10-K Filings</span><span class="dir-meta"></span></a>
       <a class="directory-link" href="../../summarize/sec-10-q-reports/"><span class="dir-name">SEC 10-Q Quarterly Reports</span><span class="dir-meta"></span></a>
